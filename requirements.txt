@@ -1,5 +1,3 @@
 colorama
-asyncio
 requests
 packaging
-re
